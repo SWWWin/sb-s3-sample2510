@@ -1,0 +1,12 @@
+spring:
+  application:
+    name: sb-s3-sample2510
+
+cloud:
+  aws:
+    s3:
+      bucket: dev-bucket-swwwin-1
+
+
+  config:
+    import: optional:classpath:application-secret.yml
